@@ -1,0 +1,12 @@
+{
+  "name": "saad-builds-skills",
+  "owner": { "name": "Saad Shaikh" },
+  "plugins": [
+    {
+      "name": "saad-builds-skills",
+      "description": "Saad Builds content skills for YouTube Shorts and Instagram Reels.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
